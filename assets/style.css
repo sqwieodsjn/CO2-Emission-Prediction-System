@@ -1,0 +1,38 @@
+body {
+    background: radial-gradient(circle at top left, #1f2933, #111827);
+    color: #e5e7eb;
+}
+
+.main {
+    padding: 2rem 3rem;
+}
+
+.stMetric {
+    background: rgba(31, 41, 55, 0.9);
+    border-radius: 0.75rem;
+    padding: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card {
+    background: linear-gradient(135deg, #111827, #1f2937);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(55, 65, 81, 0.8);
+}
+
+.card h3 {
+    color: #f9fafb;
+}
+
+.sidebar .sidebar-content {
+    background: #020617;
+}
+
+.stButton>button {
+    border-radius: 999px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+}
+

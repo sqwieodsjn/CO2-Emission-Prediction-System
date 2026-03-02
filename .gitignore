@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Jupyter / misc
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Model artifacts
+models/*.pkl
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key
+*.pem
+
